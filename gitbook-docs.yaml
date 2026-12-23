@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Biblioteca Tutorial
+  structure:
+    - type: space
+      key: space-biblioteca-tutorial
+      title: XOOPS Biblioteca Tutorial
+      path: biblioteca-tutorial
+      default: true
+      content:
+        directory: ./
